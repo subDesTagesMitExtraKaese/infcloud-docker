@@ -1,4 +1,4 @@
-ARG FROM_VARIANT=1.31.9-alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7
+ARG FROM_VARIANT=1.31.11-alpine@sha256:05bbdd396baa23e1a0d84ea5d8794b5fc2ff3f1039570159041fd859d7fec96e
 
 # Multi-stage build, see https://docs.docker.com/develop/develop-images/multistage-build/
 FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS builder
